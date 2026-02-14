@@ -2,7 +2,7 @@
  * QuizGame.jsx - The main game page.
  * Orchestrates the data fetching, question rendering, and navigation to result.
  */
-import React, { useEffect, useState } from 'react';
+import React, { useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import useQuiz from '../hooks/useQuiz';
 import ProgressBar from '../components/ProgressBar';

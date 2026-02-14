@@ -88,7 +88,7 @@ export const QuizProvider = ({ children }) => {
             isFetching.current = false;
             setLoading(false);
         }
-    }, [clearGameState, fetchQuizQuestions]); // Minimal stable dependencies
+    }, []); // Minimal stable dependencies
 
     /**
      * handleAnswer - Processes the user's selected answer.
